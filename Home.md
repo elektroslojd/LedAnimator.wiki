@@ -20,3 +20,9 @@ The Processing program loads in a svg-file with all the leds drawn up as objects
 In the program you also load in an image source material, this can be either a movie, the built in screen capture, or a web camera. For each frame the program goes through all led objects defined in the svg-file and averages the pixels inside the corresponding pixel boundaries of the source image. The program can then either save this to a file for later playback or send it directly to an Arduino through the serial port. 
 
 
+## Help
+* [Processing](https://github.com/elektroslojd/LedAnimator/wiki/Processing)
+* [Inkscape](https://github.com/elektroslojd/LedAnimator/wiki/Inkscape)
+* [Arduino](https://github.com/elektroslojd/LedAnimator/wiki/Arduino)
+
+
