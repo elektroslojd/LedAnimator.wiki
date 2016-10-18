@@ -1,4 +1,4 @@
-LedAnimator is a set of tools for creating and displaying animations on programmable leds using an Arduino and a SD-card reader. 
+[LedAnimator](https://github.com/elektroslojd/LedAnimator) is a set of tools for creating and displaying animations on programmable leds using an Arduino and a SD-card reader. 
 
 It was developed during the Elektroslöjd-project at KKV Göteborg 2016.
 [http://www.elektroslojd.kkvelectro.se/](http://www.elektroslojd.kkvelectro.se/)
