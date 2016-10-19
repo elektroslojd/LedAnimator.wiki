@@ -11,7 +11,7 @@ Draw a rectangle or some other shape representing all your leds. Select each obj
 * move them to a layer with id:`leds`
 * set the id of each object to `led1`, `led2`, `led3`...
 
-Save the file as .svg file and try to load it in the Processing program.
+Save the file as .svg file and try to [load it in the Processing program](https://github.com/elektroslojd/LedAnimator/wiki/Processing#testing-svg-file).
 
 
 ### Troubleshooting
