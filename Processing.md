@@ -20,9 +20,24 @@ There are 3 different tabs at the top left corner of the program.
 
 
 ### Convert
-1. Select an svg-file, see https://github.com/elektroslojd/LedAnimator/wiki/Inkscape#creating-the-file
+1. Select an svg-file, for help with creating this file, see https://github.com/elektroslojd/LedAnimator/wiki/Inkscape#creating-the-file
 2. Select an image source material
 3. Press the __Make Animation__ button 
+4. Press the __Stop Animation__ button, a .dat-file will be created in the Processing sketch folder
+
+#### Testing svg-file
+To make sure the svg-file is working correctly, tick the __Show Bounding Box__ checkbox. A red outline should appear indicating the bounding box for each object. If the object is rectangular in shape, the red outline should line up with the outline of the object, otherwise it should draw a box around the object.
+
+If no red outline is visible, make sure __Rect__ is selected. If that does not fix it, see https://github.com/elektroslojd/LedAnimator/wiki/Inkscape#troubleshooting for more help.
+
+
+### Playback
+1. Select an svg-file, for help with creating this file, see https://github.com/elektroslojd/LedAnimator/wiki/Inkscape#creating-the-file
+2. Select a .dat-file created during the __Convert__ step
+3. Use the video control buttons to start, stop and rewind the animation 
+
+
+### Calibrate
 
 
 
