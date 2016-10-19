@@ -12,7 +12,7 @@ Draw a rectangle or some other shape representing all your leds. Select each obj
 * set the id of each object to `led1`, `led2`, `led3`...
 
 
-![Using extension to set id's](LedAnimator/documentation/inkscape1.png)
+![Using extension to set id's](https://github.com/elektroslojd/LedAnimator/blob/master/documentation/inkscape1.png)
 
 Save the file as .svg file and try to [load it in the Processing program](https://github.com/elektroslojd/LedAnimator/wiki/Processing#testing-svg-file).
 
