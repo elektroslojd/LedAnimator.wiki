@@ -28,6 +28,8 @@ There are 3 different tabs at the top left corner of the program.
 #### Testing svg-file
 To make sure the svg-file is working correctly, tick the __Show Bounding Box__ checkbox. A red outline should appear indicating the bounding box for each object. If the object is rectangular in shape, the red outline should line up with the outline of the object, otherwise it should draw a box around the object.
 
+![Testing svg file](https://github.com/elektroslojd/LedAnimator/blob/master/documentation/ledanimator1.png)
+
 If no red outline is visible, make sure __Rect__ is selected. If that does not fix it, see https://github.com/elektroslojd/LedAnimator/wiki/Inkscape#troubleshooting for more help.
 
 
