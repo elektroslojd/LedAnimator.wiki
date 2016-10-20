@@ -40,7 +40,10 @@ If no red outline is visible, make sure __Rect__ is selected. If that does not f
 
 
 ### Calibrate
+The program can send the current color of each led object through serial data to the Arduino, this enables live preview and testing on the actual leds. First make sure the right sketch is loaded on the Arduino and correctly setup. https://github.com/elektroslojd/LedAnimator/wiki/Arduino#running-ledanimatorfromserial-sketch
 
+1. Select the port the Arduino is connected to
+2. Check the __Send to Serial Port__ checkbox
 
 
 
