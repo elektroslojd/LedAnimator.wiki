@@ -18,6 +18,15 @@ Save the file as .svg file and try to [load it in the Processing program](https:
 
 
 ### Troubleshooting
+* Make sure that in the __Document Properties__.
+  - __Display Units__ is set to `px`(pixels)
+  - Under __Custom Size__, __Units__ is set to `px`
+  - Under __Scale__, __Scale__ is set to `1` 
 
+* Remove any transformations on both the `leds` layer and each `led` object. Check the __XML Editor__. 
+
+* Check that the objects are in a layer with __ID__ `leds`. If the extension is not used to prepare the file, the id needs to be set with the __XML Editor__. The renaming of a layer in the __Layers__ panel only sets the label, not the id. 
+
+* Check that each led object has it's __ID__ set correctly. Select the object and look at the __Object Properties__ or with the __XML Editor__.
  
 
