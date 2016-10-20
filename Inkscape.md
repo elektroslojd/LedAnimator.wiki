@@ -18,7 +18,7 @@ Save the file as .svg file and try to [load it in the Processing program](https:
 
 
 ### Troubleshooting
-* Make sure that in the __Document Properties__.
+* Make sure that in the __Document Properties__:
   - __Display Units__ is set to `px`(pixels)
   - Under __Custom Size__, __Units__ is set to `px`
   - Under __Scale__, __Scale__ is set to `1` 
